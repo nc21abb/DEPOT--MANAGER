@@ -19,6 +19,11 @@ public class ControlPanel extends JPanel {
 
     private static final long serialVersionUID = 1L;
 
+    public static final Color BACKGROUND = new Color(23, 43, 58);
+    public static final Color ACCENT = new Color(48, 145, 128);
+    public static final Color TEXT = new Color(235, 242, 246);
+
+
     private final JButton processNextButton = new JButton("Process Next Customer");
     private final JButton endDayButton = new JButton("End Day");
 
@@ -37,6 +42,30 @@ public class ControlPanel extends JPanel {
     public ControlPanel(DepotController controller, ProcessingPanel processingPanel) {
 
         setLayout(new FlowLayout(FlowLayout.CENTER, 15, 10));
+        setBackground(BACKGROUND);
+
+        setBorder(BorderFactory.createCompoundBorder(
+            BorderFactory.createLineBorder(ACCENT, 1),
+            BorderFactory.createEmptyBorder(8, 10, 8, 10)
+        ));
+
+        processNextButton.setFont(new Font("Segoe UI", Font.BOLD, 13));
+        processNextButton.setBackground(ACCENT);
+        processNextButton.setForeground(Color.WHITE);
+        processNextButton.setFocusPainted(false);
+        processNextButton.setBorder(BorderFactory.createEmptyBorder(10, 18, 10, 18));
+        processNextButton.setCursor(new Cursor(Cursor.HAND_CURSOR));
+
+        endDayButton.setFont(new Font("Segoe UI", Font.BOLD, 13));
+        endDayButton.setBackground(new Color(41, 66, 83));
+        endDayButton.setForeground(TEXT);
+        endDayButton.setFocusPainted(false);
+        endDayButton.setBorder(BorderFactory.createCompoundBorder(
+            BorderFactory.createLineBorder(ACCENT, 1),
+            BorderFactory.createEmptyBorder(9, 17, 9, 17)
+        ));
+
+        endDayButton.setCursor(new Cursor(Cursor.HAND_CURSOR));
 
         // customer button
         processNextButton.addActionListener(new ActionListener() {

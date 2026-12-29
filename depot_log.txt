@@ -1,18 +1,18 @@
-[2026-12-28 22:10:13]15 parcels loaded from /Users/laryc/OneDrive - University of Hertfordshire/DepotManager_starter/DepotManager/data/parcels.txt
-[2026-12-28 22:10:13]15 customers loaded from /Users/laryc/OneDrive - University of Hertfordshire/DepotManager_starter/DepotManager/data/customers.txt
-[2026-12-28 22:10:17]WorkerDepot Worker:Parcel C101 collected John Brown, fee £7.40
-[2026-12-28 22:10:50]WorkerDepot Worker:Parcel C200 collected Mary Smith, fee £7.40
-[2026-12-28 22:11:05]WorkerDepot Worker:Parcel X59 collected Sue Jones, fee £3.15
-[2026-12-28 22:11:06]WorkerDepot Worker:Parcel C45 collected Tim Baker, fee £13.00
-[2026-12-28 22:11:06]WorkerDepot Worker:Parcel C105 collected Brian Hunter, fee £20.70
-[2026-12-28 22:11:07]WorkerDepot Worker:Parcel C112 collected Aisha Patel, fee £8.25
-[2026-12-28 22:11:08]WorkerDepot Worker:Parcel X210 collected David Okafor, fee £12.06
-[2026-12-28 22:11:08]WorkerDepot Worker:Parcel C88 collected Emma Wilson, fee £4.80
-[2026-12-28 22:11:09]WorkerDepot Worker:Parcel X73 collected Liam O'Connor, fee £7.02
-[2026-12-28 22:11:09]WorkerDepot Worker:Parcel C415 collected Grace Mwangi, fee £28.40
-[2026-12-28 22:11:10]WorkerDepot Worker:Parcel X120 collected Oliver Chen, fee £1.31
-[2026-12-28 22:11:10]WorkerDepot Worker:Parcel C250 collected Sophie Turner, fee £10.90
-[2026-12-28 22:11:11]ParcelC999 not found
-[2026-12-28 22:12:24]WorkerDepot Worker:Parcel X301 collected Hannah Lee, fee £4.41
-[2026-12-28 22:12:51]ParcelC101already collected
-[2026-12-28 22:13:37]No customer in queue to process
+[2026-12-29 18:29:54]15 parcels loaded from /Users/laryc/OneDrive - University of Hertfordshire/DepotManager_starter/DepotManager/data/parcels.txt
+[2026-12-29 18:29:54]15 customers loaded from /Users/laryc/OneDrive - University of Hertfordshire/DepotManager_starter/DepotManager/data/customers.txt
+[2026-12-29 18:30:31]WorkerDepot Worker:Parcel C101 collected John Brown, fee £7.40
+[2026-12-29 18:30:32]WorkerDepot Worker:Parcel C200 collected Mary Smith, fee £7.40
+[2026-12-29 18:30:32]WorkerDepot Worker:Parcel X59 collected Sue Jones, fee £3.15
+[2026-12-29 18:30:33]WorkerDepot Worker:Parcel C45 collected Tim Baker, fee £13.00
+[2026-12-29 18:30:34]WorkerDepot Worker:Parcel C105 collected Brian Hunter, fee £20.70
+[2026-12-29 18:30:34]WorkerDepot Worker:Parcel C112 collected Aisha Patel, fee £8.25
+[2026-12-29 18:30:35]WorkerDepot Worker:Parcel X210 collected David Okafor, fee £12.06
+[2026-12-29 18:30:35]WorkerDepot Worker:Parcel C88 collected Emma Wilson, fee £4.80
+[2026-12-29 18:30:36]WorkerDepot Worker:Parcel X73 collected Liam O'Connor, fee £7.02
+[2026-12-29 18:30:36]WorkerDepot Worker:Parcel C415 collected Grace Mwangi, fee £28.40
+[2026-12-29 18:30:37]WorkerDepot Worker:Parcel X120 collected Oliver Chen, fee £1.31
+[2026-12-29 18:30:37]WorkerDepot Worker:Parcel C250 collected Sophie Turner, fee £10.90
+[2026-12-29 18:30:38]ParcelC999 not found
+[2026-12-29 18:30:38]WorkerDepot Worker:Parcel X301 collected Hannah Lee, fee £4.41
+[2026-12-29 18:30:39]ParcelC101already collected
+[2026-12-29 18:30:39]No customer in queue to process

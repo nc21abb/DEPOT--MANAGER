@@ -22,6 +22,9 @@ public class DepotManagerFrame extends JFrame implements DepotController.DepotLi
 
     private static final long serialVersionUID = 1L;
 
+    private static final Color BACKGROUND = new Color (23, 43, 58);
+    
+
     private DepotController controller;
     private final ParcelListPanel parcelListPanel = new ParcelListPanel();
     private final CustomerQueuePanel customerQueuePanel = new CustomerQueuePanel();
@@ -41,6 +44,7 @@ public class DepotManagerFrame extends JFrame implements DepotController.DepotLi
         setTitle("Depot Management System");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(1000, 650);
+        setMinimumSize(new Dimension(850, 550));
         setLocationRelativeTo(null);
 
         //control panel 
@@ -48,8 +52,16 @@ public class DepotManagerFrame extends JFrame implements DepotController.DepotLi
 
         //arrange the panels
         setLayout(new BorderLayout(10, 10));
+
+        getContentPane().setBackground(BACKGROUND);
+        ((JPanel) getContentPane()).setBorder(
+            BorderFactory.createEmptyBorder(12, 12, 12, 12)
+        );
         
         JPanel topPanel = new JPanel(new GridLayout(1, 2, 10, 10));
+        topPanel.setBackground(BACKGROUND);
+
+        
         topPanel.add(parcelListPanel);
         topPanel.add(customerQueuePanel);
         
