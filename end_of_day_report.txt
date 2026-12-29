@@ -1,0 +1,26 @@
+=== END OF DAY REPORT ===
+
+COLLECTED PARCELS:
+C101 - £7.40
+C105 - £20.70
+C200 - £7.40
+C45 - £13.00
+X59 - £3.15
+C112 - £8.25
+X210 - £12.06
+C88 - £4.80
+X73 - £7.02
+C415 - £28.40
+X120 - £1.31
+C250 - £10.90
+X301 - £4.41
+
+UNCOLLECTED PARCELS:
+C307 - Weight: 3.00, Dimensions: 1.00 x 1.00 x 1.00, Days in depot: 0
+C99 - Weight: 20.00, Dimensions: 5.00 x 2.00 x 1.00, Days in depot: 14
+
+SUMMARY: 
+Total parcels: 15
+Collected: 13
+Uncollected: 2
+Total fees collected: £128.80
