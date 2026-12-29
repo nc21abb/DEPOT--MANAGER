@@ -8,7 +8,7 @@ package app;
 
 import controller.DepotController;
 import model.Customer;
-import model.CustomerQueue;yay
+import model.CustomerQueue;
 import model.ParcelMap;
 import model.Worker;
 import view.DepotManagerFrame;

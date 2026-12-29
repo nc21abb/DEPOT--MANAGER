@@ -9,12 +9,19 @@ package view;
 import model.ProcessingResult;
 
 import javax.swing.*;
+import javax.swing.border.TitledBorder;
+
 import java.awt.*;
 
 /** Displays details of the parcel most recently processed by the worker. */
 public class ProcessingPanel extends JPanel {
 
     private static final long serialVersionUID = 1L;
+
+    private static final Color BACKGROUND = new Color(23, 43, 58);
+    private static final Color ACCENT = new Color(48, 145, 128);
+    private static final Color TEXT = new Color(235, 242, 246);
+
 
     private final JTextArea detailsArea = new JTextArea(6, 24);
 
@@ -24,16 +31,38 @@ public class ProcessingPanel extends JPanel {
      */
     public ProcessingPanel() {
         setLayout(new BorderLayout());
+        setBackground(BACKGROUND);
 
-        setBorder(BorderFactory.createTitledBorder("Processing Results"));
+        TitledBorder titledBorder = BorderFactory.createTitledBorder(
+            BorderFactory.createLineBorder(ACCENT, 1), 
+            "Processing Results",
+            TitledBorder.LEFT, 
+            TitledBorder.TOP, 
+            new Font("Segoe UI", Font.BOLD, 14),
+            TEXT
+        );
 
-        detailsArea.setEditable(false);
-        detailsArea.setLineWrap(true);
-        detailsArea.setWrapStyleWord(true);
+        setBorder(BorderFactory.createCompoundBorder
+            (titledBorder,
+            BorderFactory.createEmptyBorder(8, 10, 10, 10)
+     ));
 
-        JScrollPane scrollPane = new JScrollPane(detailsArea);
 
-        add(scrollPane, BorderLayout.CENTER);
+       detailsArea.setBackground(BACKGROUND);
+       detailsArea.setForeground(TEXT);
+       detailsArea.setFont(new Font("Segoe UI", Font.PLAIN, 13));
+       detailsArea.setEditable(false);
+       detailsArea.setLineWrap(true);
+       detailsArea.setWrapStyleWord(true);
+       detailsArea.setBorder(BorderFactory.createEmptyBorder(8, 10, 8, 10));
+       
+       
+       JScrollPane scrollPane = new JScrollPane(detailsArea);
+       scrollPane.setBorder(BorderFactory.createLineBorder(new Color(58, 79, 94)));
+
+       scrollPane.getViewport().setBackground(BACKGROUND); 
+
+       add(scrollPane, BorderLayout.CENTER);
     }
 
     /**
@@ -66,4 +95,5 @@ public class ProcessingPanel extends JPanel {
             );
         }
     }
+
 }
